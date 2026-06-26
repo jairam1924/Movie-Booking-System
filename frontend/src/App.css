@@ -1,0 +1,29 @@
+
+/* Hover Effect */
+.navbar a:hover {
+  color: #f59e0b;
+}
+
+
+
+
+.card-body{
+  height: 200px;
+  background-color: rgb(138, 138, 223);
+  font-family:'Times New Roman', Times, serif;
+  transition: background-color 0.3s ease, translate 0.3s ease, border-radius 0.3s ease;
+}
+
+.card-title{
+  color: black;
+  font-weight: bold;
+}
+.card-text{
+  color: aliceblue;
+}
+
+.card-body:hover{
+ background-color: #f59e0b;
+ border-radius: 10%;
+ translate:0 -8px;
+}
